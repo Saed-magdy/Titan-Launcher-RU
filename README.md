@@ -206,7 +206,8 @@ Current version: **v3.2.23** (`Titan_Launcher_RU_v3.2.23.apk`)
    adb install -r Titan_Launcher_RU_v3.2.23.apk
    ```
    or copy it to a USB stick and open it on the car screen.
-3. Requires Android 8.1+ (API 27), armv7.
+3. For the 360° dashcam suite, also install `Titan_Launcher_Service_Dashcam.apk` from the same release; an active Titan PRO subscription is required.
+4. Requires Android 8.1+ (API 27), armv7.
 
 ## Titan PRO activation
 
