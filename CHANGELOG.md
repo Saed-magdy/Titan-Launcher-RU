@@ -1,5 +1,22 @@
 # Titan Launcher RU — Журнал изменений
 
+> [!CAUTION]
+> **Внимание при установке — требуются два файла**
+>
+> Этот выпуск состоит из **двух файлов, которые нужно установить оба**:
+> 1. **Titan_Launcher_RU_v3.2.23.apk** — лаунчер.
+> 2. **Titan_Launcher_Service_Dashcam.apk** — служба камеры 360°.
+>
+> Установите оба файла, затем один раз откройте лаунчер заново. Без службы видеорегистратора функции записи камеры 360° работать не будут. Для работы службы в версии RU требуется активная подписка Titan PRO.
+>
+> **Installation notice — two files required**
+>
+> This release consists of **two files that must both be installed**:
+> 1. **Titan_Launcher_RU_v3.2.23.apk** — the launcher.
+> 2. **Titan_Launcher_Service_Dashcam.apk** — the 360° camera service.
+>
+> Install both files, then reopen the launcher once. Without the dashcam service, the 360° camera recording features will not work. The RU edition requires an active Titan PRO subscription to use the service.
+
 ## Версия 3.2.23 — первый выпуск
 
 Первый официальный выпуск Titan Launcher для русскоязычной версии головного устройства. В этом документе перечислены все основные возможности лаунчера, доступные в данной версии.
