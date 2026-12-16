@@ -10,6 +10,8 @@ Get the latest APK from **[Releases](https://github.com/Saed-magdy/Titan-Launche
 
 Current version: **v3.2.23** (`Titan_Launcher_RU_v3.2.23.apk`)
 
+**Changelog:** see [CHANGELOG.md](CHANGELOG.md) for the full feature list and release notes.
+
 ## Features
 
 - English + Russian UI, portrait 960×1080 head-unit layout
