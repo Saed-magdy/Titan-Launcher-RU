@@ -8,26 +8,124 @@ Official **release repository** for the RU edition of **Titan Launcher** (Titan 
 
 Get the latest APK from **[Releases](https://github.com/Saed-magdy/Titan-Launcher-RU/releases/latest)**.
 
-Current version: **v3.2.23** (`Titan_Launcher_RU_v3.2.23.apk`)
+Current version: **v3.2.28** (`Titan_Launcher_RU_v3.2.28.apk`)
 
 ## Titan Launcher RU — Журнал изменений
 
+## Версия 3.2.28 — 21 декабря 2026
+
 > [!CAUTION]
-> **Внимание при установке — требуются два файла**
+> **Внимание при установке — необходимо обновить оба файла**
 >
 > Этот выпуск состоит из **двух файлов, которые нужно установить оба**:
-> 1. **Titan_Launcher_RU_v3.2.23.apk** — лаунчер.
-> 2. **Titan_Launcher_Service_Dashcam.apk** — служба камеры 360°.
+> 1. **Titan_Launcher_RU_v3.2.28.apk** — лаунчер (10.7 MB).
+> 2. **Titan_Launcher_Service_Dashcam.apk** — служба видеорегистратора 360° и камеры слепых зон (260 KB).
 >
-> Установите оба файла, затем один раз откройте лаунчер заново. Без службы видеорегистратора функции записи камеры 360° работать не будут. Для работы службы в версии RU требуется активная подписка Titan PRO.
+> Установите оба файла, затем один раз откройте лаунчер заново. В этом выпуске служба обновлена для поддержки **камеры слепых зон** вместе с записью 360°. Для работы службы в версии RU требуется активная подписка Titan PRO.
 >
 > **Installation notice — two files required**
 >
 > This release consists of **two files that must both be installed**:
-> 1. **Titan_Launcher_RU_v3.2.23.apk** — the launcher.
-> 2. **Titan_Launcher_Service_Dashcam.apk** — the 360° camera service.
+> 1. **Titan_Launcher_RU_v3.2.28.apk** — the launcher (10.7 MB).
+> 2. **Titan_Launcher_Service_Dashcam.apk** — the 360° dashcam and blind spot camera service (260 KB).
 >
-> Install both files, then reopen the launcher once. Without the dashcam service, the 360° camera recording features will not work. The RU edition requires an active Titan PRO subscription to use the service.
+> Install both files, then reopen the launcher once. This release updates the companion service to power the **Blind Spot Camera** alongside 360° dashcam recording. The RU edition requires an active Titan PRO subscription to use the service.
+
+---
+
+## Русский
+
+### 1. Камера слепых зон (Blind Spot Camera)
+#### Автоматическое и ручное управление
+- Автоматический показ живой полосы камеры в верхней части экрана при включении поворотника (правый поворотник открывает правую камеру, левый — левую). На аварийную сигнализацию не реагирует и мгновенно закрывается после выключения поворотника.
+- Быстрое ручное включение и отключение с кнопок на руле.
+- Умный приоритет: автоматически уступает штатной камере 360° и выключенному экрану, а также закрывается кнопкой «Назад».
+
+#### Настройки отображения
+- Два режима отображения: **Вид зеркала (Mirror View)** с широким боковым обзором и значком слепой зоны или **3D-вид (3D View)**.
+- Регулировка **затемнения фона** под полосой камеры (Слабое / Среднее / Сильное) и опция **зеркального отражения** изображения по горизонтали.
+- Добавлена кнопка **обновления службы видеорегистратора** прямо из настроек лаунчера с отображением статуса службы и разрешения поверх других окон.
+
+### 2. Встроенный Sound Master и безопасное усиление громкости до 120%
+#### Titan Sound Master
+- В новом разделе настроек **Звук и усиление (Sound & Boost)** встроен модуль улучшения качества и чистоты звука, использующий аудиопроцессор автомобиля со встроенной защитой динамиков.
+- Доступны **4 готовых звуковых профиля**: **Titan Max**, **Extreme**, **Club** и **Vocal**.
+
+#### Безопасное усиление громкости до 120%
+- Отдельный переключатель постепенного усиления громкости выше 100% на **4 плавных шага по 5%** (105% / 110% / 115% / 120%) со встроенным безопасным ограничением для защиты динамиков.
+- При нажатии «Громче» на 100% появляется быстрое подтверждение безопасности перед усилением; поддерживаются кнопки громкости на руле и на экране.
+- Сохраняется чёткость **голосовых подсказок навигации (GPS)**, полная базовая громкость на 100%, а все параметры звука входят в резервную копию настроек.
+
+### 3. Полная палитра цветов (Custom Color Picker)
+#### Свободный выбор любого оттенка
+- Добавлена радужная кнопка **+** в конце строк выбора цвета для **акцентного цвета интерфейса**, **фона 3D-автомобиля** и **фона страниц виджетов**.
+- Интерактивный выбор цвета с **мгновенным предпросмотром**, отображением кода цвета и автоматической историей **последних 6 пользовательских цветов**.
+- Автоматическая подстройка контрастности текста и кнопок, а также плавные тёмные и светлые градиенты для удобной читаемости при любом выбранном цвете.
+
+### 4. Монитор памяти (RAM и ZRAM) и умная автоочистка
+#### Контроль памяти в реальном времени
+- В разделе **Система и RAM** добавлена карточка живого мониторинга **RAM и ZRAM** с цветной шкалой загрузки (обычный, жёлтый от 80%, красный от 90%) и кнопкой очистки в одно касание.
+
+#### Умная автоматическая очистка RAM
+- Добавлена опция **умной автоочистки памяти** (по умолчанию выключена для безопасности): срабатывает при достижении выбранного порога (**75%**, **80%** или **85%**) с паузой между запусками и отчётом о последней очистке.
+- Автоматически защищает важные приложения (лаунчер, клавиатуру, навигацию, активные плееры и пользовательские исключения).
+
+### 5. Интерфейс, векторные иконки и стабильность
+- Обновлены значки в меню добавления виджетов, панели страниц и встроенных виджетах Titan — теперь используются чёткие единые **векторные иконки**.
+- Обновлена структура разделов настроек, а все новые параметры полностью поддерживаются резервным копированием и восстановлением.
+
+### Важные примечания по обновлению
+- **Обновите оба APK:** этот выпуск включает обновлённую службу (Titan_Launcher_Service_Dashcam.apk), необходимую и для **видеорегистратора 360°**, и для **камеры слепых зон** — пожалуйста, установите/обновите **оба файла**.
+- **Во избежание конфликтов звука:** если ранее вы устанавливали отдельное приложение для усиления звука (например, TitanAudioMaster или Bass Boost), рекомендуется удалить его и использовать встроенный модуль **Звук и усиление**.
+
+---
+
+## English
+
+### 1. Blind Spot Camera
+#### Automatic & Manual Operation
+- Automatically displays a live camera strip at the top of the screen when activating a turn signal (right signal shows the right camera; left signal shows the left camera). Hazard lights do not trigger it, and the strip closes immediately once the signal turns off.
+- Quick manual toggle via steering-wheel buttons.
+- Smart priority handling that yields automatically to the car's OEM 360° camera or screen-off state, and dismisses instantly with the Back button.
+
+#### View & Display Customization
+- Choose between **Mirror View** (wide side-camera mirror with Blind Spot badge) or **3D View** (classic rear + side 3D view).
+- Adjustable **background dimming** behind the camera strip (Light / Medium / Strong) and an optional **Mirror Stream** horizontal flip.
+- Added an in-app **Dashcam Service Update** button right inside Settings, along with live service status and overlay permission check.
+
+### 2. Built-in Sound Master & Safe Volume Boost (up to 120%)
+#### Titan Sound Master
+- Integrated an all-in-one audio enhancement suite under the new **Sound & Boost** settings tab, utilizing the car's audio processing with built-in speaker protection.
+- Includes **4 ready-to-use sound profiles**: **Titan Max**, **Extreme**, **Club**, and **Vocal**.
+
+#### Safe Volume Boost (up to 120%)
+- Independent toggle to boost volume gradually beyond 100% in **4 smooth 5% steps** (105% / 110% / 115% / 120%) with a built-in safety cap to protect the car speakers.
+- Pressing Volume Up at 100% displays a quick safety confirmation before boosting, with full support for steering-wheel volume buttons and on-screen controls.
+- Protects GPS navigation voice guidance clarity, preserves full baseline loudness at 100%, and saves all audio preferences in Settings Backup & Restore.
+
+### 3. Full Custom Color Picker
+#### Unlimited Color Customization
+- Added a rainbow **+** custom color picker at the end of the color rows for **UI Accent Color**, **3D Car Background**, and **Widget Pages Background**.
+- Interactive color picker with **live preview**, color code display, and automatic history of your **last 6 custom colors**.
+- Automatic text/button contrast adjustment and smooth dark/light gradients for clear readability with any chosen color.
+
+### 4. Live RAM & ZRAM Monitor + Smart Auto-Cleanup
+#### Real-Time Memory Monitoring
+- Added a **Live RAM & ZRAM Monitor** inside **System & RAM** with a color-coded usage bar (normal, yellow at 80%, red at 90%) and a 1-tap manual cleanup button.
+
+#### Smart Auto-RAM Cleanup
+- Added an optional **Smart Auto-Cleanup** toggle (off by default for safety) that cleans memory automatically at your chosen threshold (**75%**, **80%**, or **85%**) with a cooldown interval and last-cleanup status report.
+- Automatically protects essential apps (launcher, keyboard, navigation, active music players, and your custom excluded apps).
+
+### 5. UI, Vector Icons & Stability
+- Upgraded icons across widget pickers, the page manager bar, and built-in Titan widgets to crisp, unified **vector icons**.
+- Updated Settings navigation to organize the new sections cleanly, with full backup and restore support for all new preferences.
+
+### Important Update & Installation Notes
+- **Update Both APKs:** This release includes an updated companion service (Titan_Launcher_Service_Dashcam.apk) required for both **360° Dashcam** and **Blind Spot Camera** — please install/update **both** the Launcher APK and the Dashcam Service APK.
+- **Avoid Audio Conflicts:** If you previously installed a standalone audio booster app (such as TitanAudioMaster or Bass Boost), please uninstall it and use the built-in **Sound & Boost** engine instead.
+
+---
 
 ## Версия 3.2.23 — первый выпуск
 
@@ -220,7 +318,7 @@ Current version: **v3.2.23** (`Titan_Launcher_RU_v3.2.23.apk`)
 1. Download the APK from Releases.
 2. Install on the head unit:
    ```
-   adb install -r Titan_Launcher_RU_v3.2.23.apk
+   adb install -r Titan_Launcher_RU_v3.2.28.apk
    ```
    or copy it to a USB stick and open it on the car screen.
 3. For the 360° dashcam suite, also install `Titan_Launcher_Service_Dashcam.apk` from the same release; an active Titan PRO subscription is required.
