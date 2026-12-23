@@ -8,7 +8,7 @@ Official **release repository** for the RU edition of **Titan Launcher** (Titan 
 
 Get the latest APK from **[Releases](https://github.com/Saed-magdy/Titan-Launcher-RU/releases/latest)**.
 
-Current version: **v3.2.28** (`Titan_Launcher_RU_v3.2.28.apk`)
+Current version: **v3.2.29** — `Titan_Launcher_RU_v3.2.29.apk`
 
 ## Titan Launcher RU — Журнал изменений
 
